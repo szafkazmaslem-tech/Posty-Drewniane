@@ -1,0 +1,42 @@
+
+{
+  "company_name": "Meble Drewniane Pracownia Jacenty",
+  "city": "Męcinka",
+  "audience": "osoby urządzające domy i mieszkania, właściciele domów, miłośnicy naturalnego drewna, klienci poszukujący mebli na wymiar, małe firmy, gospodarstwa agroturystyczne i obiekty turystyczne",
+  "tone": "fachowy, naturalny, przyjazny, spokojny, pomocny, podkreślający jakość ręcznej pracy i doświadczenie stolarza",
+  "services": [
+    "ręczna produkcja mebli drewnianych",
+    "meble drewniane na wymiar",
+    "komody i szafki z litego drewna",
+    "szafy, łóżka i meble do sypialni",
+    "meble rustykalne i tradycyjne",
+    "meble z drewna z odzysku i starych belek",
+    "stoły i ławy drewniane",
+    "altany, wiaty i mała architektura drewniana",
+    "drewniane domki i konstrukcje ogrodowe",
+    "indywidualne projekty mebli i wyposażenia wnętrz"
+  ],
+  "customer_questions": [
+    "Ile kosztuje wykonanie drewnianej komody na zamówienie?",
+    "Czy wykonujecie meble według indywidualnego projektu?",
+    "Jakie gatunki drewna wykorzystujecie do produkcji mebli?",
+    "Czy można zamówić meble z litego drewna?",
+    "Ile czasu trwa wykonanie mebli na wymiar?",
+    "Czy wykonujecie meble w stylu rustykalnym?",
+    "Czy można wykonać meble ze starych belek?",
+    "Jak zabezpieczacie drewno przed wilgocią i uszkodzeniami?",
+    "Czy realizujecie zamówienia na terenie całej Polski?",
+    "Jak wygląda proces zamówienia mebli?",
+    "Czy wykonujecie stoły, ławy i meble ogrodowe?",
+    "Czy projektujecie i wykonujecie altany oraz wiaty drewniane?"
+  ],
+  "news_queries": [
+    "trendy w meblarstwie drewnianym i wyposażeniu wnętrz",
+    "meble z litego drewna i naturalne materiały",
+    "nowoczesne technologie w stolarstwie i obróbce drewna",
+    "design rustykalny i meble z drewna z odzysku",
+    "ekologiczne rozwiązania w produkcji mebli"
+  ],
+  "cta": "Masz pomysł na meble z naturalnego drewna? Napisz do nas. Wspólnie stworzymy projekt dopasowany do Twoich potrzeb. Meble wykonujemy ręcznie, z dbałością o każdy szczegół.",
+  "groq_model": "openai/gpt-oss-120b"
+}
